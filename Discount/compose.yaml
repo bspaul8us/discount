@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  # Spring Boot application
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: discount-app
+    ports:
+      - "8089:8089"
